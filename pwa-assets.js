@@ -1,9 +1,12 @@
 // Gerado por npm run sync. Somente arquivos públicos.
-const HONRA_CACHE = "honra-public-a501d0b8c46cea76";
+const HONRA_CACHE = "honra-public-1a66111f872061b0";
 const HONRA_FILES = [
   "agentes.html",
   "aplicativo.html",
   "app.js",
+  "assets/barra-360x/OpenDyslexic-Bold.woff2",
+  "assets/barra-360x/OpenDyslexic-Regular.woff2",
+  "assets/barra-360x/barra-360x.js",
   "assets/escudo-honra.svg",
   "assistants-data.js",
   "assistants-engine.js",
