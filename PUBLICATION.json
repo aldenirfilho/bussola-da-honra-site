@@ -118,7 +118,7 @@
     "mensagens/index.html": "fb9326f7723d7f98b438bd66a5fe5653e3de973e19b161f0201eb2841cdeed26",
     "platform.js": "37f9f84c849d94c1493b0bf34cad4ee20508421f68e3c6f2be8680e4d64abcaf",
     "privacidade.html": "6f270ff259b4aae4a539b1c81ab982f907c07d4e8b2298447ab80766ac5029d7",
-    "pwa-assets.js": "be8d17ea6d4ed8336988ba906c50db5d498d41710e5fb0c09249430f9d748fdf",
+    "pwa-assets.js": "f8ea6839f89424acdb0810b3c82f25c824689b2359c48f93a0f39ed419d87265",
     "pwa.css": "bc59a32dfd4ddc512fee82735e7bda8a000ea50ebfa445d9b82a1916947d4aa6",
     "pwa.js": "1ec9adf56aec5cb40c8952b10f83b26d1b9babae022a05c501253616b10e23da",
     "README.md": "efb5997f9906bb228acce3fb495dbcf23f4bb7d694d9c165e84cb1e5ab910818",
@@ -128,6 +128,6 @@
     "assets/barra-360x/OpenDyslexic-Bold.woff2": "b534a0b84ef3cca941ebdb506ce3f4e0010aa4ef881271bac8b6959dbf694fbf",
     "assets/barra-360x/OpenDyslexic-OFL.txt": "caafcccfb70fc72458fcbda812ec8f0a06cb300cbabb87eabbb30b946124394b",
     "assets/barra-360x/OpenDyslexic-Regular.woff2": "0441bc21071e42db57c217f93fbc48d3b55a2987c02814c94dc93621c42e8695",
-    "assets/barra-360x/barra-360x.js": "52f718aaa16ee6ff1dd8f15425cce4d2e664bc3872527104adf12f6546713436"
+    "assets/barra-360x/barra-360x.js": "26c5cc6b72fcd907f983a855cd5fa00ac9a5cc13248d7d3b6c51d581c8d75698"
   }
 }

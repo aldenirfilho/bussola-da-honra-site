@@ -1,5 +1,5 @@
 // Gerado por npm run sync. Somente arquivos públicos.
-const HONRA_CACHE = "honra-public-1a66111f872061b0";
+const HONRA_CACHE = "honra-public-520c54039602af03";
 const HONRA_FILES = [
   "agentes.html",
   "aplicativo.html",
